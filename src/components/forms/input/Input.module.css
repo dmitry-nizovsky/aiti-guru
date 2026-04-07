@@ -1,0 +1,85 @@
+.Input {
+    display: flex;
+    flex-direction: column;
+}
+
+.Input__label {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    padding: 2.5px 0;
+    margin-bottom: 6px;
+}
+
+.Input__field {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #ededed;
+    height: 55px;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+}
+.Input__field__error {
+    border: 1px solid red;
+}
+
+.Input__error {
+    color: red;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+}
+
+.Input__wrapper {
+    position: relative;
+}
+
+.Input__clear,
+.Input__eyes {
+    display: block;
+    border: none;
+    background: none;
+    cursor: pointer;
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    outline: none;
+    color: #C9C9C9;
+}
+.Input__clear:focus-visible,
+.Input__eyes:focus-visible {
+    color: #3b82f6;
+}
+
+.Input__field__withAfterIcon {
+    padding-right: 50px;
+}
+
+.Input__field__withBeforeIcon {
+    padding-left: 50px;
+}
+
+.Input__eyes__off svg {
+    position: relative;
+    top: -1.5px;
+    left: -1px;
+}
+
+.Input__beforeIcon {
+    display: block;
+    border: none;
+    background: none;
+    cursor: pointer;
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    outline: none;
+    color: #C9C9C9;
+}

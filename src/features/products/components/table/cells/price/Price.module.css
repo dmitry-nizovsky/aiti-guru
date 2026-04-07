@@ -1,0 +1,8 @@
+.Price {
+    font-family: "Roboto Mono", monospace;
+    font-size: 16px;
+    color: #222222;
+}
+.Price__tail {
+    color: #999999;
+}

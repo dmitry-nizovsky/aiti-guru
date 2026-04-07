@@ -1,0 +1,8 @@
+.Rating {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    color: #000;
+}
+.Rating__low {
+    color: red;
+}

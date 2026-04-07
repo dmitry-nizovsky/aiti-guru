@@ -1,0 +1,57 @@
+.Search {
+    background-color: #fff;
+    padding: 28px 30px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.Search__container {
+    padding: 20px 0 30px 0;
+}
+.Search__title {
+    font-family: "Cairo", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    position: absolute;
+    left: 30px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+}
+.Search__field {
+    width: 50vw;
+    position: relative;
+}
+.Search__input {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    background-color: #F3F3F3;
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 12px 20px 12px 52px;
+    outline: none;
+}
+.Search__input::placeholder {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+}
+.Search__input:focus-visible {
+    border: 1px solid #CFCFCF;
+}
+.Search__icon {
+    display: block;
+    border: none;
+    background: none;
+    cursor: pointer;
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    outline: none;
+    color: #999999;
+}

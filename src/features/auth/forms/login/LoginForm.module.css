@@ -1,0 +1,126 @@
+.LoginForm__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #F9F9F9;
+}
+.LoginForm__wrapper {
+    background-color: #FFF;
+    border-radius: 40px;
+    width: 515px;
+    padding: 6px;
+}
+
+.LoginForm__border {
+    --radius: 34px;
+    --stroke: 1px;
+    background: radial-gradient(circle at 100% 100%, #ffffff 0, #ffffff calc(var(--radius) - var(--stroke)), transparent calc(var(--radius) - var(--stroke))) 0% 0%/var(--radius) var(--radius) no-repeat,
+            radial-gradient(circle at 0 100%, #ffffff 0, #ffffff calc(var(--radius) - var(--stroke)), transparent calc(var(--radius) - var(--stroke))) 100% 0%/var(--radius) var(--radius) no-repeat,
+            radial-gradient(circle at 100% 0, #ffffff 0, #ffffff calc(var(--radius) - var(--stroke)), transparent calc(var(--radius) - var(--stroke))) 0% 100%/var(--radius) var(--radius) no-repeat,
+            radial-gradient(circle at 0 0, #ffffff 0, #ffffff calc(var(--radius) - var(--stroke)), transparent calc(var(--radius) - var(--stroke))) 100% 100%/var(--radius) var(--radius) no-repeat,
+            linear-gradient(#ffffff, #ffffff) 50% 50%/calc(100% - var(--stroke) * 2) calc(100% - var(--radius) * 2) no-repeat,
+            linear-gradient(#ffffff, #ffffff) 50% 50%/calc(100% - var(--radius) * 2) calc(100% - var(--stroke) * 2) no-repeat,
+            linear-gradient(0deg, transparent 20%, #ededed 100%);
+    border-radius: var(--radius);
+    padding: var(--stroke);
+    box-sizing: content-box;
+}
+
+.LoginForm {
+    display: flex;
+    flex-direction: column;
+    border-radius: 34px;
+    padding: 48px;
+    background: linear-gradient(to bottom,  rgba(35,35,35,0.03) 0%, 50%,rgba(35,35,35,0) 100%);
+}
+
+.LoginForm__input {
+    margin-bottom: 16px;
+}
+
+.LoginForm__checkbox {
+    margin-top: 4px;
+    margin-bottom: 20px;
+}
+
+.LoginForm__error {
+    color: red;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    padding: 16px 0;
+}
+
+.LoginForm__logo {
+    text-align: center;
+}
+
+.LoginForm__info {
+    margin: 32px 0;
+    text-align: center;
+}
+
+.LoginForm__title {
+    color: #232323;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: 12px;
+    margin-top: 0;
+}
+
+.LoginForm__subtitle {
+    color: #E0E0E0;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: transparent;
+    background-color: #E0E0E0;
+    text-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.17);
+    background-clip: text;
+    margin: 0;
+}
+
+.LoginForm__submit {
+    margin-bottom: 16px;
+}
+
+.LoginForm__divider {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #E0E0E0;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.LoginForm__divider::before,
+.LoginForm__divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #EDEDED;
+}
+
+.LoginForm__divider:not(:empty)::before {
+    margin-right: .5em;
+}
+
+.LoginForm__divider:not(:empty)::after {
+    margin-left: .5em;
+}
+
+.LoginForm__createAccount {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    color: #6C6C6C;
+    margin-top: 48px;
+    text-align: center;
+}
+
+.LoginForm__createLink {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #242EDB;
+}

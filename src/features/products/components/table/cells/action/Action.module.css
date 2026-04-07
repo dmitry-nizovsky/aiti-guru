@@ -1,0 +1,9 @@
+.Action {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+.Action__icon {
+    color: #B2B3B9;
+    cursor: pointer;
+}

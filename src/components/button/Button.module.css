@@ -1,0 +1,66 @@
+.Button {
+    position: relative;
+    border: 1px solid #ededed;
+    padding: 10px 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    height: 54px;
+}
+
+.Button__default {
+    background-color: #fff;
+    border: 1px solid #ededed;
+    color: #333;
+}
+
+.Button__primary {
+    background-color: #242ed8;
+    border: 1px solid #367aff;
+    color: #fff;
+}
+
+.Button__large {
+    height: 54px;
+    border-radius: 12px;
+    padding: 10px 20px;
+}
+.Button__hasIcon.Button__large {
+    width: 54px;
+}
+
+.Button__medium {
+    height: 42px;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+.Button__hasIcon.Button__medium {
+    width: 42px;
+}
+
+.Button__small {
+    height: 32px;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+.Button__hasIcon.Button__small {
+    width: 32px;
+}
+
+.Button__before {
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 20px;
+}
+
+.Button__hasBeforeIcon.Button__medium {
+    padding-left: 54px;
+}
+.Button__hasIcon {
+    padding: 8px;
+}
+
+

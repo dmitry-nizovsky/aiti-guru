@@ -1,0 +1,64 @@
+.Table {
+    position: relative;
+}
+.Table__container {
+    background-color: #fff;
+    padding: 30px;
+}
+.Table__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    min-width: 680px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.Table__table th {
+    font-family: "Cairo", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #B2B3B9;
+    text-align: left;
+    border-bottom: 1px solid #eff2f8;
+    padding: 30px 0;
+}
+.Table__table td {
+    padding: 16px 18px 16px 0;
+    border-bottom: 2px solid #eff2f8;
+    vertical-align: middle;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    color: #1e2a44;
+}
+
+.Table__table th:first-child,
+.Table__table td:first-child {
+    padding-left: 18px;
+}
+
+.Table__table tbody tr:hover {
+    background-color: #fafbff;
+    transition: 0.1s;
+}
+.Table__preview {
+    width: 48px;
+}
+.Table__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Table__title {
+    font-family: "Cairo", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+.Table__refresh {
+    color: #515161;
+}
+.Table__action {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}

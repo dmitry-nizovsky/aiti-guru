@@ -1,0 +1,77 @@
+.Checkbox {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    gap: 12px;
+    font-size: 1rem;
+    color: #1f2a44;
+    font-weight: 500;
+    }
+
+.Checkbox:hover input ~ .Checkbox__checkmark {
+    border-color: #3C538E;
+    background-color: #f0f9ff;
+}
+
+.Checkbox__checkmark {
+    content: "";
+    position: relative;
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    background-color: #ffffff;
+    border: 2px solid #B2B3B9;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.Checkbox__checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+    left: 7px;
+    top: 3px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.Checkbox input:checked ~ .Checkbox__checkmark {
+    background-color: #3C538E;
+    border-color: #B2B3B9;
+}
+
+.Checkbox input:focus-visible ~ .Checkbox__checkmark {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+.Checkbox input:disabled ~ .Checkbox__checkmark {
+    background-color: #eef2f6;
+    border-color: #d1d9e6;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.Checkbox__field {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+.Checkbox__label {
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    color: #9c9c9c;
+}

@@ -1,0 +1,16 @@
+.CreateProduct__error {
+    color: red;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+}
+.CreateProduct__form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.CreateProduct__action {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    justify-content: end;
+}
